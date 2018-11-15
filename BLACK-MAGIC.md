@@ -1,6 +1,8 @@
 
 ###### This is the official black magic guide for Legend of Xenon.
 
+<br>
+
 ## About Black Magic In Legend of Xenon
 
 Several types of monster in Infinite Dungeon have the power to use black magic against the player character. This allows them to blast the character with magical energy (possibly without needing to be on a roguespace cardinal), to teleport around the dungeon level (possibly summoning other monsters at the same time), and to afflict the player with various unpleasant conditions.
