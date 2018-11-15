@@ -1,6 +1,5 @@
-# AI
 
-###### This is the official AI (Artificial intelligence) spoiler for Legend of Xenon.
+###### This is the official AI (Artificial intelligence) guide for Legend of Xenon.
 
 ## Terminological Note
 
