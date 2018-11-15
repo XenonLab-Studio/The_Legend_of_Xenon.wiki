@@ -1,6 +1,5 @@
-# RINGS
 
-###### This spoiler describes the behaviour of the rings found in Legend of Xenon.
+###### This guide describes the behaviour of the rings found in Legend of Xenon.
 
 ## Fire Ring
 
