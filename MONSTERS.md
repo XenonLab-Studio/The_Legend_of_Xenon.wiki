@@ -1,6 +1,8 @@
 
 ###### This is the official monster guide for Legend of Xenon.
 
+<br>
+
 ## Properties of Monsters
 
 * **Stupid**: Stupid monsters move randomly when they cannot see you.
