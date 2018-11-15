@@ -1,6 +1,8 @@
 
 ###### This guide describes the behaviour of the various armours found in Legend of Xenon.
 
+<br>
+
 **NOTE:** Pure-agility defence is used against necromantic ranged attacks of the **"bolt"** type.
 
 ## Mundane Robe
