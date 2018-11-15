@@ -1,6 +1,5 @@
-# SCROLLS
 
-###### This spoiler describes the behaviour of the scrolls found in Legend of Xenon.
+###### This guide describes the behaviour of the scrolls found in Legend of Xenon.
 
 ## Teleport Scroll
 
