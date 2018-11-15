@@ -1,6 +1,5 @@
-# MONSTERS
 
-###### This is the official monster spoiler for Stephen Legend of Xenon.
+###### This is the official monster guide for Legend of Xenon.
 
 ## Properties of Monsters
 
