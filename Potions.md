@@ -1,6 +1,8 @@
 
 ###### This guide describes the behaviour of the potions found in Legend of Xenon.
 
+<br>
+
 ## Healing Potion
 
 Heals 3-36 points of damage; if the healing exceeds the player's missing hit points, the player gains one maximum hit point.
