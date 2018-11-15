@@ -7,6 +7,6 @@
   - [[Armour]]
 
 ### Spoilers About Monsters:
-  - [[AI]] - Monster AI algorithm descriptions.
+  - [[AI]] - Monsters AI algorithm descriptions.
   - [[Black Magic]] - How black magic works.
-  - [[Monsters]] - Some notes about monster properties.
+  - [[Monsters]] - Some notes about monsters properties.
