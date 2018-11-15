@@ -1,6 +1,5 @@
-# BLACK MAGIC
 
-###### This is the official black magic spoiler for Legend of Xenon.
+###### This is the official black magic guide for Legend of Xenon.
 
 ## About Black Magic In Legend of Xenon
 
