@@ -1,6 +1,6 @@
 ## ARMOURS
 
-###### This spoiler describes the behaviour of the various armours found in Legend of Xenon.
+###### This guide describes the behaviour of the various armours found in Legend of Xenon.
 
 **NOTE:** Pure-agility defence is used against necromantic ranged attacks of the **"bolt"** type.
 
