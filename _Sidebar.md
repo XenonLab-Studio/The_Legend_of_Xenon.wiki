@@ -1,12 +1,12 @@
 - **[[Home]]**
 
 ### Spoilers About Items:
-  - [[Scrolls]]
-  - [[Potions]]
-  - [[Rings]]
-  - [[Armour]]
+  - [[SCROLLS]]
+  - [[POTIONS]]
+  - [[RINGS]]
+  - [[ARMOURS]]
 
 ### Spoilers About Monsters:
   - [[AI]] - Monsters AI algorithm descriptions.
-  - [[Black Magic]] - How black magic works.
-  - [[Monsters]] - Some notes about monsters properties.
+  - [[BLACK MAGIC]] - How black magic works.
+  - [[MONSTERS]] - Some notes about monsters properties.
