@@ -8,7 +8,7 @@ Legend of Xenon uses roguelike geometry, in which space is rigidly quantised int
 
 ## Movement Selection Algorithms
 
-There are five movement selection algorithms used in Stephen Legend of Xenon, as follows:
+There are five movement selection algorithms used in Legend of Xenon, as follows:
 
 ## Naive AI
 
