@@ -1,6 +1,8 @@
 
 ###### This guide describes the behaviour of the rings found in Legend of Xenon.
 
+<br>
+
 ## Fire Ring
 
 Makes the player immune to fire damage, and increases the player's melee damage by 50% + 2d4 points against enemies that do not resist fire.
