@@ -1,8 +1,6 @@
 
 ###### This guide describes the behaviour of the various armours found in Legend of Xenon.
 
-**NOTE:** Pure-agility defence is used against necromantic ranged attacks of the **"bolt"** type.
-
 <br>
 
 ## Mundane Robe
@@ -44,3 +42,5 @@ Meteoric plate armour provides eighteen points of defence, and gives the player 
 ## Sacred Chainmail
 
 Sacred chainmail provides fifteen points of defence, and makes the player resistance to necromantic damage. It counts as chainmail for pure-agility defence.
+
+**NOTE:** Pure-agility defence is used against necromantic ranged attacks of the **"bolt"** type.
