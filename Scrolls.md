@@ -1,4 +1,3 @@
-<br>
 
 ###### This guide describes the behaviour of the scrolls found in Legend of Xenon.
 
