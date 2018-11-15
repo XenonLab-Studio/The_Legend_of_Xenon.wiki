@@ -1,6 +1,5 @@
-# POTIONS
 
-###### This spoiler describes the behaviour of the potions found in Legend of Xenon.
+###### This guide describes the behaviour of the potions found in Legend of Xenon.
 
 ## Healing Potion
 
