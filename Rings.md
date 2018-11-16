@@ -1,5 +1,5 @@
 
-###### This guide describes the behaviour of the rings found in Legend of Xenon.
+###### This guide describes the behaviour of the rings found in The Legend of Xenon.
 
 <br>
 
