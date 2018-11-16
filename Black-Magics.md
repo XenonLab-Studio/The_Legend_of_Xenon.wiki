@@ -1,5 +1,5 @@
 
-###### This is the official black magic guide for Legend of Xenon.
+###### This is the official black magic guide for The Legend of Xenon.
 
 <br>
 
