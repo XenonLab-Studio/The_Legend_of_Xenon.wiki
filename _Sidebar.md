@@ -3,7 +3,7 @@
   - [[About Legend of Xenon]]
   - [[Gameplay Information]]
   - [[New Features]]
-  - [[Bugs Reports]]
+  - [[Bugs Fixes]]
   - [[Thanks]]
 
 ### Guide Items:
