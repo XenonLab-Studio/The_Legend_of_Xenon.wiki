@@ -4,7 +4,7 @@
   - [[Gameplay Information]]
   - [[New Features]]
   - [[Bugs Fixes]]
-  - [[Thanks]]
+  - [[Credits]]
 
 ### Guide Items:
   - [[Scrolls]]
