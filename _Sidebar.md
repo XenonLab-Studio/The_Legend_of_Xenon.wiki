@@ -1,7 +1,8 @@
 - **[[Home]]**
 ### Info
   - [[About Legend of Xenon]]
-  - [[Gameplay Informations]]
+  - [[Gameplay Information]]
+  - [[New Features]]
   - [[Bugs Reports]]
   - [[Thanks]]
 
