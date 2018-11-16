@@ -1,6 +1,7 @@
 
 NEW FEATURES IN RELEASE 1.7
------------
+---------------------------
+
 * The curses-based display module should do much less I/O now.
 * There is now a "wizard" mode for debugging purposes. Enable it by changing
   the WIZARD_MODE macro in lox.h from 0 to 1.
