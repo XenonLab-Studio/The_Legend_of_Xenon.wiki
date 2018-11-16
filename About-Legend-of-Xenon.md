@@ -1,5 +1,3 @@
-## ABOUT THE GAME
------------------
 
 The Xenon legend is conceptually trivial: you are trapped in a complex, infinitely deep dungeon from which you say you can not escape. You're not ready to give up your life yet, are you? kill as many enemies as possible before your life ends.
 
