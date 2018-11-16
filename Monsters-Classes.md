@@ -1,5 +1,5 @@
 
-###### This is the official monster guide for Legend of Xenon.
+###### This is the official monsters guide for Legend of Xenon.
 
 <br>
 
