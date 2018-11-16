@@ -1,11 +1,11 @@
 
-###### This is the official AI guide for Legend of Xenon.
+###### This is the official AI guide for The Legend of Xenon.
 
 <br>
 
 ## Terminological Note
 
-Legend of Xenon uses roguelike geometry, in which space is rigidly quantised into square cells, and the distance from a cell A to another cell B, joined to it at either an edge or a corner, is exactly 1. The distance from cell A to a distant cell C is the minimum number of edges and vertices which one must traverse to get from cell A to cell C. The "cardinal directions" of roguespace are the directions in which one can move from one cell to an adjacent cell.
+The Legend of Xenon uses roguelike geometry, in which space is rigidly quantised into square cells, and the distance from a cell A to another cell B, joined to it at either an edge or a corner, is exactly 1. The distance from cell A to a distant cell C is the minimum number of edges and vertices which one must traverse to get from cell A to cell C. The "cardinal directions" of roguespace are the directions in which one can move from one cell to an adjacent cell.
 
 ## Movement Selection Algorithms
 
