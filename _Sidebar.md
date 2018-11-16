@@ -1,6 +1,8 @@
 - **[[Home]]**
 ### Info
   - [[About Legend of Xenon]]
+  - [[Gameplay Informations]]
+  - [[Bugs Reports]]
   - [[Thanks]]
 
 ### Guide Items:
