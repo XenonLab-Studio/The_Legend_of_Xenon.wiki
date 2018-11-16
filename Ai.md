@@ -1,6 +1,7 @@
-<br>
 
 ###### This is the official AI guide for Legend of Xenon.
+
+<br>
 
 ## Terminological Note
 
