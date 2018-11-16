@@ -1,4 +1,7 @@
 - **[[Home]]**
+### Info
+  - [[About Legend of Xenon]]
+  - [[Thanks]]
 
 ### Guide Items:
   - [[Scrolls]]
